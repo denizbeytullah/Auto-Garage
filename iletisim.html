@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Araç seçimi için temel öneriler ve otomobil rehberi."
+    />
+    <title>Araç Seçimi | AUTO GARAGE</title>
+    <link rel="stylesheet" href="stil.css" />
+  </head>
+  <body>
+    <header>
+      <div class="kapsayici menu">
+        <a class="logo" href="index.html">AUTO GARAGE</a>
+        <nav>
+          <a href="index.html">Ana Sayfa</a><a href="arabalar.html">Arabalar</a
+          ><a href="hakkimda.html">Hakkımda</a
+          ><a href="iletisim.html">Araç Seçimi</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="kapsayici bolum">
+        <h1>Size Uygun Araç Türünü Keşfedin</h1>
+        <p>
+          Araba seçerken kullanım amacınız önemlidir. Aşağıdaki seçeneklerden
+          size en uygun olanı seçerek kısa bir öneri alın.
+        </p>
+        <form id="aracFormu">
+          <label for="ihtiyac">Aracı en çok ne için kullanacaksınız?</label
+          ><select id="ihtiyac" required>
+            <option value="gunluk">Günlük şehir içi ulaşım</option>
+            <option value="aile">Aile ve uzun yolculuklar</option>
+            <option value="elektrik">
+              Elektrikli araçları keşfetmek
+            </option></select
+          ><button class="buton" type="submit">Öneriyi Göster</button>
+          <p id="aracSonuc" aria-live="polite"></p>
+        </form>
+        <h2>Seçim Yaparken</h2>
+        <ul>
+          <li>Günlük kullanım mesafenizi düşünün.</li>
+          <li>Bagaj ve yolcu alanı ihtiyacınızı belirleyin.</li>
+          <li>Yakıt veya enerji maliyetlerini karşılaştırın.</li>
+        </ul>
+        <p>
+          Diğer araç türlerini görmek için
+          <a href="arabalar.html">Arabalar sayfasına</a> göz atabilirsiniz.
+        </p>
+      </section>
+    </main>
+    <footer>AUTO GARAGE | Otomobil Dünyası</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
